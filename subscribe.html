@@ -19,18 +19,18 @@
   <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-  <link rel="stylesheet" href="style.css?v=marin4">
+  <link rel="stylesheet" href="style.css?v=marin45">
 </head>
 <body class="interior subscribe">
-  <div class="page">
-    <header class="bar">
-      <a class="home" href="index.html">Jacob Lokshin</a>
+  <header class="bar">
+      <a class="home" href="index.html"><span class="sr">Jacob Lokshin</span><img class="wordmark-art" src="img/jacob-lokshin-wordmark.svg" width="1312" height="132" alt="" aria-hidden="true"></a>
       <nav aria-label="Main navigation">
         <a href="blog.html">blog</a>
         <a href="about.html">about</a>
         <a href="subscribe.html" aria-current="page">subscribe</a>
       </nav>
     </header>
+  <div class="page">
 
     <h1 class="sr">Subscribe</h1>
 
@@ -47,6 +47,7 @@
       <button type="submit">Subscribe</button>
     </form>
 
+    <footer class="site-footer">
     <ul class="contact">
       <li><a href="mailto:jacob@lokshin.co">Email</a></li>
       <li><a href="https://www.linkedin.com/in/jlokshin/" rel="noopener" target="_blank">LinkedIn</a></li>
@@ -54,6 +55,7 @@
     </ul>
 
     <p class="foot">© Jacob Lokshin</p>
+    </footer>
   </div>
   <script>
     (function () {
@@ -63,6 +65,7 @@
       set('first_referrer', document.referrer); set('current_referrer', document.referrer);
     })();
   </script>
-  <div class="landscape" aria-hidden="true"><div class="fog fog-one"></div><div class="fog fog-two"></div></div>
+  <div class="landscape" aria-hidden="true"><div class="animated-landscape" aria-hidden="true"></div></div>
+  <script src="fog.js?v=4" defer></script>
 </body>
 </html>

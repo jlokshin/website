@@ -12,12 +12,24 @@ Static personal site. No build step.
 The redesign lives on `marin-redesign`; do not merge or deploy until reviewed.
 Run `python3 -m http.server 8000` in this directory and open http://localhost:8000.
 
-The footer uses `img/marin-headlands.jpg`, generated with the built-in image tool:
-"Hyper-realistic fine-art panoramic photograph of spring green Marin Headlands,
-layered grassy coastal ridgelines, thin marine fog in the valleys, early morning
-warm light, clear pale ivory sky (#FAF5ED), no buildings, water, roads, people or text."
+The footer uses `img/marin-graphic-clear.avif`, an animation clean plate made from
+the approved graphic-novel artwork. Its baked-in fog was removed so the actual
+illustrated cloud shapes can move. The original illustrated and photographic
+assets remain available in `img/`.
 
-`img/fog-texture.svg` supplies a tileable translucent fog texture. Two independently
-moving CSS layers repeat seamlessly in 75- and 110-second loops. The landscape stays
-still. `prefers-reduced-motion: reduce` stops both layers. Fonts are self-hosted in
-`fonts/editorial.css` so the layout works without Google Fonts access.
+`fog.js` animates opaque ivory cloud contours with printed halftone texture. Separate
+copies of the landscape mask the clouds behind the middle and foreground hills.
+The cloud silhouettes curl and deform as they drift, without blur or transparency.
+Animation pauses when the footer is off screen or the tab is hidden; reduced-motion
+mode displays a still composition. Fonts are self-hosted in `fonts/editorial.css`.
+
+The masthead uses `img/jacob-lokshin-wordmark.svg`, preserving the regular lettering
+from the approved rendered study as a transparent graphic. The name remains
+available as accessible text; body and navigation continue to use web fonts.
+
+Blog rows pair text with inline SVG doodles: drifting espresso steam and a coffee
+drop, plus a gently rocking offer scale. CSS loops stop for reduced-motion preferences.
+
+Production artwork uses AVIF at its original pixel dimensions. The wordmark embeds
+only the visible crop. WOFF2 fonts retain the site's characters and selected weights.
+The original full-size assets remain in local branch `marin-redesign-original-assets`.

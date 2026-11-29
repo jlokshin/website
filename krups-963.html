@@ -19,9 +19,6 @@
 <link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&family=League+Spartan:wght@800&display=swap" rel="stylesheet">
 <style>
 :root{
   --cream:#f9e7c9; --paper:#fdf3e3; --ink:#1a1a1a; --muted:rgba(26,26,26,.68); --tan:#c9bca8;
@@ -137,13 +134,21 @@ svg .hl-lbl{fill:var(--ink)}
 .dash{stroke-dasharray:5 4}
 @media (prefers-reduced-motion:reduce){.flow{animation:none}#cut [data-on],#cut #wl,#cut #knobg{transition:none}}
 </style>
+<link rel="stylesheet" href="style.css?v=marin44">
+<link rel="stylesheet" href="espresso.css?v=17">
 </head>
-<body>
+<body class="interior espresso">
+<header class="bar">
+  <a class="home" href="index.html"><span class="sr">Jacob Lokshin</span><img class="wordmark-art" src="img/jacob-lokshin-wordmark.svg" width="1312" height="132" alt="" aria-hidden="true"></a>
+  <nav aria-label="Main navigation"><a href="blog.html" aria-current="page">blog</a><a href="about.html">about</a><a href="subscribe.html">subscribe</a></nav>
+</header>
 <main>
-<header class="bar"><a class="home" href="https://lokshin.co">Jacob Lokshin</a><nav><a href="https://lokshin.co/blog" aria-current="page">Blog</a><a href="https://lokshin.co/about">About</a><a href="https://lokshin.co/subscribe">Subscribe ↗</a></nav></header>
-
+<div class="article-heading">
 <h1>How a steam espresso maker works</h1>
-<p class="deck">The hardware and physics powering my 1985 Krups espresso machine</p>
+<p class="deck"><em>The hardware and physics powering my 1985 Krups espresso machine</em></p>
+
+<p class="byline"><time datetime="2026-11">Nov 2026</time></p>
+</div>
 
 <div class="dedrow">
 <p class="ded">For my grandfather, Norman Fuchs, a brilliant physicist—and even better grandfather. He used this little espresso maker every morning for 40 years; I’ve used it for two.<span style="display:block;height:10px"></span>He would not like that I’ve simplified some of the math throughout this post. And he would definitely groan at the Pedro Pascal meme.</p>
@@ -263,7 +268,7 @@ svg .hl-lbl{fill:var(--ink)}
 </div>
 
 <h2>How it works</h2>
-<p>Step through a brew to see what each part does.</p>
+<p>Click through the 5 steps below to see what each part does.</p>
 <div class="fig">
   <svg id="cut" viewBox="0 0 900 610" role="img" aria-labelledby="ct cd">
   <title id="ct">Cutaway of the Krups 963 brewing</title>
@@ -344,9 +349,9 @@ svg .hl-lbl{fill:var(--ink)}
 
 <h2>Espresso is defined by pressure</h2>
 <p><i>Espresso</i> and <i>pressure</i> share the Latin root <i>pressus</i>, meaning “pressed.” This is fortunate, because my grandfather thoroughly enjoyed both coffee and Latin.</p>
-<p>Water, heated, becomes steam. Steam takes up more space than the water it came from. As steam builds up, trapped, it begins pressing harder and harder against the water below. Pressure builds (<b>P</b>).</p>
-<p>But wait, there's an escape hatch! The riser tube opens to the room's air, with pressure <b>P₀</b> (P &gt; P₀). Seizing its opportunity to escape the relentless steam pressure, water begins shawshanking its way up and out the riser tube.</p>
-<p>Once steam pressure exceeds the weight of the water going up the tube, hot water is propelled out, through your coffee grounds, to delicious, caffeinated freedom.</p>
+<p>Water, heated, becomes steam. Trapped steam begins pressing against the water below. Pressure builds (<b>P</b>).</p>
+<p>But wait, there's an escape hatch! The riser tube opens to the room's air, with pressure <b>P₀</b> (P &gt; P₀). Seizing its opportunity to escape the relentless steam, water begins shawshanking its way up and out.</p>
+<p>Once steam pressure exceeds the weight of the water in the tube, hot water is propelled out, through your coffee grounds, to delicious, caffeinated freedom.</p>
 <div class="aside"><figure class="pair"><div class="pp"><img src="img/krups-963/blaise.jpg" alt="Painted portrait of Blaise Pascal"><img src="img/krups-963/pedro.jpg" alt="Photo of Pedro Pascal"></div><figcaption>2 Pa</figcaption></figure>
 <p><b>A little physics:</b> pressure is measured in pascals (Pa). Regular Palo Alto air is ~101 kPa, roughly 1 "bar." Fancy espresso machines are "9&nbsp;bar," meaning the incremental pressure they produce is ~9x regular air. My humble Krups maxes out around 3&nbsp;bar, which is fine by me—I'm a 3&nbsp;bar kind of guy. Here’s a standard steam table, for reference:</p>
 <table class="tbl"><tr><th>Boiler temperature</th><th>Steam pressure (absolute)</th><th>Extra push beyond room air</th></tr>
@@ -381,15 +386,15 @@ svg .hl-lbl{fill:var(--ink)}
   </svg>
   <div class="rng"><label for="pr" style="font-weight:700">Steam pressure above the room</label><input id="pr" type="range" min="0" max="200" step="0.5" value="0"><output id="pv" for="pr"></output></div>
   </div>
-<p>It takes ~1 kPa to push the water up the pipe. All the remaining pressure is used to press the water through the packed coffee grounds. The finer the grind, the more pressure it takes to get through them (which is why drip coffee uses a coarser grind).</p>
+<p>It takes ~1 kPa to push the water up the pipe. The remaining pressure presses water through the packed coffee grounds. The finer the grind, the more pressure it takes (hence, drip coffee uses a coarser grind).</p>
 
 <h2>A coil of wire heats the water</h2>
 <p>I remember sitting at the kitchen table on the phone with my grandfather, asking him to explain electricity to me. Given he was plucked from Staten Island obscurity at 16 as a winner of the “super bowl of science,” Westinghouse Electric’s talent search, and given a full ride to study physics at Carnegie Mellon — he seemed sufficiently qualified.</p>
-<p>Quick vocab: <b>Voltage</b> (V) is how hard your wall outlet pushes electric charge. <b>Current</b> (I, from the French <i>intensité de courant</i>, duh) is how much charge flows per second, measured in amps. <b>Resistance</b> (R) is how much the wire fights that current.</p>
+<p>Vocab: <b>Voltage</b> (V) is how hard your outlet pushes electric charge. <b>Current</b> (I, from the French <i>intensité de courant</i>, duh) is how much charge flows per second, measured in amps. <b>Resistance</b> (R) is how much the wire fights that current.</p>
 <p>A thin wire coil provides the resistance. As charge squeezes through the wire, it shakes the metal’s atoms. That shaking is heat.</p>
-<p><b>Power</b> (P again) measures how fast the charged coil generates that heat. My mighty Krups provides 800 watts of power, when plugged into a standard 120 volt wall outlet.</p>
-<p>The on/off switch completes the connection (a circuit), from the outlet to the coil and back. When off, the loop is broken; air acts as an insulator blocking the current. When flicked on, metal meets metal, the loop closes, and current flows through the coil. Current (I) = Power (P) / Voltage (V), implying the current flowing through our circuit is 6.7 amps.</p>
-<p>Press the switch below to see how the Krups’ coil boils water, to create steam pressure.</p>
+<p><b>Power</b> (P again) measures how fast the charged coil generates that heat. My mighty Krups draws 800 watts from a standard 120-volt outlet.</p>
+<p>The on/off switch completes the connection (a circuit), from the outlet to the coil and back. Flick the switch and metal meets metal, closing the circuit and sending current through the coil. Current (I) = Power (P) / Voltage (V), implying the current flowing through our circuit is 6.7 amps.</p>
+<p>Press the switch to see how the Krups’ coil boils water to create steam pressure.</p>
 <div class="fig">
   <svg id="elec" viewBox="0 50 720 280" role="img" aria-labelledby="et ed">
     <title id="et">Electric circuit: wall, switch, heating coil, back to the wall</title>
@@ -433,12 +438,24 @@ t = 100,000 J ÷ 800 W = 125 seconds (~2 minutes)</div>
 <tr><td>Grind</td><td>medium</td><td>fine</td><td>very fine</td></tr>
 <tr><td>Brew time</td><td>8 minutes</td><td>2-4 minutes</td><td>25-30 seconds</td></tr>
 <tr><td>Cup</td><td>350 mL</td><td>240 mL</td><td>60 mL</td></tr></table>
-<p style="margin-top:20px">But, I like it that way. My little Krups 963 may not make café-quality espresso, but it has lasted 40 years. And it’s designed simply enough that when I need to, I can (and do) actually take it apart to fix it. In an age of planned obsolescence, enshittification, and $1,800 smart fridges that unilaterally decide to start showing you ads, I’m quite happy with my $50 espresso maker.</p>
+<p style="margin-top:20px">But, I like it that way. My little Krups 963 may not make café-quality espresso, but it has lasted 40 years. And it’s simple enough that I can—and do—take it apart to fix it. In an age of planned obsolescence, enshittification, and $1,800 smart fridges that unilaterally decide to start showing you ads, I’m quite happy with my $50 espresso maker.</p>
 <p>Amidst everything, my Krups lives on. In some small way, so does my grandfather.</p>
 
 <p class="src" style="color:var(--ink)">Big thank you to Bryan Macomber (<a href="https://mechanical-pencil.com/">Mechanical Pencil</a>) and Bartosz Ciechanowski (<a href="https://ciechanow.ski/">ciechanow.ski</a>) for inspiring this post with their amazing interactive engineering visualizations. Go check them out asap.</p>
 <p class="src" style="border-top:none;margin-top:8px;padding-top:0"><b style="color:var(--ink)">Sources:</b> <a href="https://www.manualslib.com/manual/679704/Krups-963.html?page=3#manual">Krups 963 instruction book (ManualsLib)</a> · <a href="https://www.engineeringtoolbox.com/saturated-steam-properties-d_457.html">Saturated steam properties (Engineering Toolbox)</a> · <a href="https://fortune.com/2025/09/19/samsung-family-hub-refrigerators-advertisements/">Fortune on Samsung’s refrigerator ads</a></p>
+<footer class="article-footer"><a href="blog.html">← All essays and projects</a><a href="subscribe.html">Subscribe</a></footer>
+<footer class="site-footer">
+  <ul class="contact">
+    <li><a href="mailto:jacob@lokshin.co">Email</a></li>
+    <li><a href="https://www.linkedin.com/in/jlokshin/" rel="noopener" target="_blank">LinkedIn</a></li>
+    <li><a href="https://substack.com/@loks" rel="noopener" target="_blank">Substack</a></li>
+  </ul>
+  <p class="foot">© Jacob Lokshin</p>
+</footer>
 </main>
+<div class="landscape" aria-hidden="true"><div class="animated-landscape" aria-hidden="true"></div></div>
+<script src="fog.js?v=4" defer></script>
+<script src="article-progress.js?v=3" defer></script>
 <script>
 (function(){
   var svg=document.getElementById("boom"),btn=document.getElementById("toggle");

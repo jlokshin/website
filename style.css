@@ -21,7 +21,7 @@ body{position:relative;isolation:isolate;-webkit-font-smoothing:antialiased}
 .k{font-variant:small-caps;font-size:.91em;letter-spacing:.065em}
 .contact{margin-top:6rem;gap:2.2rem;font-size:1rem}
 .foot{margin-top:1.5rem;font-size:.65rem;opacity:.5}
-.landscape{position:absolute;bottom:0;left:0;right:0;width:100%;height:auto;aspect-ratio:3/1;max-height:none;background:url('img/marin-headlands.jpg') center bottom/100% 100% no-repeat;z-index:0;mask-image:linear-gradient(to bottom,transparent,black 30%);-webkit-mask-image:linear-gradient(to bottom,transparent,black 30%)}
+.landscape{position:absolute;bottom:0;left:0;right:0;width:100%;height:auto;aspect-ratio:3/1;max-height:none;background:url('img/marin-graphic-clear.avif') center bottom/100% 100% no-repeat;z-index:0;mask-image:linear-gradient(to bottom,transparent,black 30%);-webkit-mask-image:linear-gradient(to bottom,transparent,black 30%)}
 .fog{left:0;width:200%;height:24%;border-radius:0;background:url('img/fog-texture.svg') 0 50%/50% 100% repeat-x;filter:blur(2px);will-change:transform;animation:fog-flow 75s linear infinite;opacity:.52;mask-image:linear-gradient(100deg,transparent 2%,black 28%,black 90%,transparent);-webkit-mask-image:linear-gradient(100deg,transparent 2%,black 28%,black 90%,transparent)}
 .fog-one{bottom:19%;transform:rotate(-3deg)}
 .fog-two{bottom:9%;height:26%;opacity:.35;animation:fog-flow-reverse 110s linear infinite}
@@ -47,3 +47,162 @@ body{font-optical-sizing:auto;font-kerning:normal;font-variant-ligatures:common-
 .entries h2{line-height:1.16;font-size:2.1rem}.entries p{font-size:1.125rem;line-height:1.5}.meta{font-size:.66rem;letter-spacing:.12em}
 .prose.intro{font-size:1.375rem;line-height:1.48}.contact{font-size:1rem;letter-spacing:-.01em}
 @media(max-width:700px){.biography{font-size:1.16rem;line-height:1.53;letter-spacing:-.005em;text-align:left;hyphens:none}.bar nav,.home-center nav{font-size:.8rem;letter-spacing:.12em}.entries h2{font-size:1.7rem}.prose.intro{font-size:1.2rem}.contact{font-size:.95rem}}
+
+/* Interior masthead: a compact centered signature above a full-width hairline. */
+.interior .bar{margin:0;padding-top:1rem;text-align:center}
+.interior .bar .home{font-size:clamp(2rem,3.25vw,2.75rem);line-height:1.1;margin:0 1.5rem .9rem}
+.interior .bar nav{border-top:1px solid rgba(37,37,37,.2);padding:1.05rem 1.5rem 0;gap:2.6rem;font-size:.875rem;letter-spacing:.08em}
+.interior .page{min-height:calc(100svh - 160px);padding-top:5.5rem}
+@media(max-width:700px){.interior .bar{padding-top:.85rem}.interior .bar .home{font-size:2rem;margin-bottom:.8rem}.interior .bar nav{gap:1.8rem;font-size:.8rem;padding-top:1rem}.interior .page{padding-top:3.5rem}}
+
+/* The stationary feathered masks blend every edge; only the cloud texture moves. */
+.fog,.fog-two{left:-8%;width:116%;height:34%;border-radius:0;background:none;filter:blur(6px);opacity:.55;transform:none;animation:none;will-change:auto;mask-image:radial-gradient(ellipse closest-side,#000 15%,rgba(0,0,0,.85) 45%,transparent 100%);-webkit-mask-image:radial-gradient(ellipse closest-side,#000 15%,rgba(0,0,0,.85) 45%,transparent 100%)}
+.fog-one{bottom:13%}
+.fog-two{bottom:4%;height:30%;opacity:.36}
+.fog::before{content:'';position:absolute;inset:0 auto 0 0;width:200%;background:url('img/fog-texture.svg?v=3') 0 50%/50% 100% repeat-x;will-change:transform;animation:fog-flow 75s linear infinite}
+.fog-two::before{animation-name:fog-flow-reverse;animation-duration:110s}
+@media(prefers-reduced-motion:reduce){.fog::before{animation:none;transform:none;will-change:auto}}
+
+/* Colored entry markers grow without moving the surrounding text. */
+.entries a{grid-template-columns:1rem minmax(0,1fr) auto;column-gap:1.15rem}
+.entries .pip{display:block;width:1rem;height:1rem;margin-top:.6rem;border-radius:50%;background:var(--red);transform:scale(1);transition:transform 180ms ease-out}
+.entries [data-kind="project"] .pip{background:#647747}
+.entries a:focus-visible .pip{transform:scale(1.25)}
+@media(hover:hover){.entries a:hover .pip{transform:scale(1.25)}}
+@media(max-width:700px){.entries a{grid-template-columns:.85rem minmax(0,1fr);column-gap:.9rem}.entries .pip{width:.85rem;height:.85rem;margin-top:.45rem}.entries .meta{grid-column:2}}
+@media(prefers-reduced-motion:reduce){.entries .pip{transition:none}}
+
+/* Keep descriptions and metadata in ink when an entry is hovered or focused. */
+.entries a:hover,.entries a:focus-visible{color:var(--ink)}
+.entries a:hover h2,.entries a:focus-visible h2{color:var(--red)}
+
+/* Transparent animated billows blend softly into the inked valleys. */
+.fog-canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;filter:blur(2px);mask-image:linear-gradient(to bottom,transparent 48%,#000 61%,#000 83%,transparent 96%);-webkit-mask-image:linear-gradient(to bottom,transparent 48%,#000 61%,#000 83%,transparent 96%)}
+
+/* Opaque ink-and-halftone fog is woven between separate hill planes. */
+.animated-landscape{position:absolute;inset:0;pointer-events:none}
+.animated-landscape svg{display:block;width:100%;height:100%}
+
+/* Approved regular lettering, preserved directly from the rendered wordmark. */
+.wordmark-art{display:block;width:100%;height:auto}
+.interior .bar .home{display:block;width:min(23rem,calc(100% - 3rem));margin:0 auto .9rem;line-height:0}
+.home-center{width:100%}
+.home-center h1{width:min(82vw,55rem);margin:0 auto 2.2rem;line-height:0}
+
+/* A quieter reading scale for the editorial pages. */
+.biography{font-size:1.25rem}
+.blog .prose.intro{font-size:1.125rem}
+.blog .entries h2{font-size:1.75rem}
+.blog .entries p{font-size:1rem}
+@media(max-width:700px){.biography{font-size:1.1rem}.blog .prose.intro{font-size:1.1rem}.blog .entries h2{font-size:1.5rem}}
+
+/* Illustrated editorial rows: small moving marginalia beside each story. */
+.blog .intro{max-width:none;text-align:center;margin-bottom:3.5rem;font-style:italic}
+.blog .entries{max-width:none}
+.blog .entries a{grid-template-columns:1rem minmax(0,1fr) 15rem;gap:1.15rem;align-items:start;padding:2rem 0}
+.blog .entry-copy{padding-top:.35rem}
+.blog .entries h2{margin-bottom:.65rem}
+.blog .entries p{max-width:36rem}
+.blog .entries .meta{display:block;margin-top:1.1rem;padding:0}
+.entry-art{display:block;width:100%;aspect-ratio:4/3;overflow:hidden;color:var(--ink)}
+.entry-art svg{display:block;width:100%;height:100%}
+.coffee-art{background:#e8c4a3}.offer-art{background:#d5ddc6}
+.steam{animation:doodle-steam 4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.steam-two{animation-delay:-2s}
+.coffee-drop{animation:doodle-drop 3s ease-in infinite}
+.balance-beam{transform-origin:140px 74px;animation:doodle-balance 7s ease-in-out infinite}
+.rocket-flame{transform-box:fill-box;transform-origin:top;animation:doodle-flame 1.3s ease-in-out infinite alternate}
+@keyframes doodle-steam{0%{transform:translateY(5px) scaleX(.9);opacity:0}25%{opacity:.8}75%{opacity:.8}100%{transform:translateY(-8px) scaleX(1.15);opacity:0}}
+@keyframes doodle-drop{0%,25%{transform:translateY(0);opacity:0}32%{opacity:1}70%{transform:translateY(20px);opacity:1}75%,100%{transform:translateY(20px);opacity:0}}
+@keyframes doodle-balance{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg)}}
+@keyframes doodle-flame{from{transform:scaleY(.65)}to{transform:scaleY(1.15)}}
+@media(max-width:800px){.blog .entries a{grid-template-columns:.85rem minmax(0,1fr) 11rem;gap:.9rem}}
+@media(max-width:600px){.blog .intro{text-align:left;margin-bottom:2rem}.blog .entries a{grid-template-columns:.85rem minmax(0,1fr);padding:1.5rem 0}.blog .entry-art{grid-column:2;width:min(100%,16rem);margin-top:.4rem}.blog .entries .meta{margin-top:.8rem}}
+@media(prefers-reduced-motion:reduce){.entry-art *{animation:none!important}.coffee-drop{opacity:1}}
+
+/* Tighter spacing around the illustrated blog index. */
+.blog .page{padding-top:3rem}
+.blog .intro{margin-bottom:2.5rem}
+.blog .entries a{grid-template-columns:1rem minmax(0,1fr) 12rem;padding:1.5rem 0}
+@media(max-width:800px){.blog .entries a{grid-template-columns:.85rem minmax(0,1fr) 10rem}}
+@media(max-width:600px){.blog .page{padding-top:2rem}.blog .intro{margin-bottom:1.5rem}.blog .entries a{grid-template-columns:.85rem minmax(0,1fr);padding:1.25rem 0}.blog .entry-art{width:min(100%,12rem)}}
+
+/* Keep the illustrated index comfortably centered on wide screens. */
+.blog .entries{max-width:55rem}
+
+/* Illustrated rows no longer need a separate colored marker. */
+.blog .entries a{grid-template-columns:minmax(0,1fr) 12rem}
+@media(max-width:800px){.blog .entries a{grid-template-columns:minmax(0,1fr) 10rem}}
+@media(max-width:600px){.blog .entries a{grid-template-columns:minmax(0,1fr)}.blog .entry-art{grid-column:1}}
+
+/* Compact magazine-style navigation beneath the wordmark. */
+.interior .bar nav{font:500 .68rem/1.5 Inter,sans-serif;letter-spacing:.13em;text-transform:uppercase}
+@media(max-width:700px){.interior .bar nav{font-size:.68rem}}
+
+/* A lighter literary headline face. */
+@font-face{font-family:'EB Garamond';font-style:normal;font-weight:400;font-display:swap;src:url('fonts/eb-garamond-400.woff2') format('woff2')}
+@font-face{font-family:'EB Garamond';font-style:normal;font-weight:600;font-display:swap;src:url('fonts/eb-garamond-600.woff2') format('woff2')}
+@font-face{font-family:'EB Garamond';font-style:normal;font-weight:700;font-display:swap;src:url('fonts/eb-garamond-700.woff2') format('woff2')}
+.entries h2{font-family:'EB Garamond',Garamond,Georgia,serif;font-weight:400;letter-spacing:-.015em}
+
+/* A moonshot vignette for the Strategy Bridge essay. */
+.moonshot-art{background:#c3d1d8}
+.moonshot-plane{animation:moonshot-flight 6s ease-in-out infinite}
+.moonshot-stars{animation:moonshot-shimmer 5s ease-in-out infinite}
+@keyframes moonshot-flight{0%,100%{transform:translate(-3px,4px)}50%{transform:translate(3px,-4px)}}
+@keyframes moonshot-shimmer{0%,100%{opacity:.55}50%{opacity:1}}
+
+/* Biography and a compact portrait/contact column. */
+.about .about-layout{display:grid;grid-template-columns:minmax(0,1fr) 17rem;gap:4.5rem;align-items:start}
+.about .biography{max-width:none;margin:0;padding:0;text-align:left;hyphens:none}
+.about .biography::before{content:none}
+.about-profile{min-width:0;padding-top:.25rem}
+.profile-portrait{position:relative;aspect-ratio:4/5;overflow:hidden}
+.profile-portrait img{position:absolute;display:block;width:125%;max-width:none;height:auto;left:-25%;bottom:0}
+.profile-links{list-style:none;padding:0;margin:1.5rem 0 0}
+.profile-links li+li{margin-top:1rem}
+.profile-links a{display:flex;justify-content:space-between;gap:.75rem;align-items:baseline;text-decoration:none}
+.profile-links a>span:first-child{font:500 .6rem/1.5 Inter,sans-serif;letter-spacing:.09em;text-transform:uppercase;color:#746b62}
+.profile-links a>span:last-child{font:400 .95rem/1.5 'Source Serif 4',Georgia,serif}
+.profile-links a>span:last-child span{font-size:.8em;margin-left:.25rem;color:var(--red)}
+.about .foot{margin-top:3rem}
+@media(max-width:900px){.about .about-layout{grid-template-columns:minmax(0,1fr) 14rem;gap:2.5rem}}
+@media(max-width:700px){.about .about-layout{grid-template-columns:minmax(0,1fr);gap:2rem}.about-profile{width:min(100%,18rem)}.profile-links{margin-top:1.25rem}}
+
+/* Readable, left-aligned About biography. */
+.about .biography{font-family:'EB Garamond',Garamond,Georgia,serif;font-size:20px;line-height:1.6;text-align:left}
+@media(max-width:700px){.about .biography{text-align:left}}
+
+/* Inset contact details beneath the portrait. */
+.about .profile-links{margin-left:1rem}
+.about .profile-links a{display:flex;font:400 18px/1.5 Inter,sans-serif;letter-spacing:0;text-transform:none}
+.about .profile-links a>span:first-child,.about .profile-links a>span:last-child{font:inherit;letter-spacing:inherit;text-transform:none}
+.about .profile-links a>span:first-child{display:block;color:var(--ink)}
+.about .profile-links a>span:last-child{display:block;color:#746b62}
+.about .profile-links a:hover>span{color:var(--red)}
+@media(min-width:701px) and (max-width:900px){.about .profile-links a{flex-wrap:wrap;gap:.2rem .75rem}}
+
+/* Align contact rows with the portrait and tighten their vertical rhythm. */
+.about .profile-links{margin-left:9%}
+.about .profile-links li+li{margin-top:.4rem}
+
+@font-face{font-family:'Libre Caslon Text';font-style:normal;font-weight:400 700;font-display:swap;src:url('fonts/libre-caslon-text.woff2') format('woff2')}
+@font-face{font-family:'Libre Caslon Text';font-style:italic;font-weight:400 700;font-display:swap;src:url('fonts/libre-caslon-text-italic.woff2') format('woff2')}
+
+/* ET Book offers a Bembo-like comparison without requiring a commercial font. */
+@font-face{font-family:'ET Book';font-style:normal;font-weight:400;font-display:swap;src:url('fonts/et-book-roman.woff2') format('woff2')}
+@font-face{font-family:'ET Book';font-style:normal;font-weight:600 700;font-display:swap;src:url('fonts/et-book-bold.woff2') format('woff2')}
+@font-face{font-family:'ET Book';font-style:italic;font-weight:400;font-display:swap;src:url('fonts/et-book-italic.woff2') format('woff2')}
+
+/* Carry the chosen Caslon reading style into the blog. */
+.blog .prose.intro,.blog .entries p{font-family:'EB Garamond',Garamond,Georgia,serif;font-size:18px;line-height:1.75}
+
+/* Contact links and copyright share a single aligned footer row. */
+.interior .site-footer{display:flex;justify-content:space-between;align-items:baseline;gap:1.5rem;flex-wrap:wrap;margin-top:4rem}
+.interior .site-footer .contact{font:400 14px/1.5 Inter,sans-serif;letter-spacing:0;text-transform:none;gap:1.5rem;margin:0;padding:0}
+.interior .site-footer .contact a{border:0;text-decoration:none}
+.interior .site-footer .foot{font:400 11px/1.5 Inter,sans-serif;letter-spacing:0;text-transform:none;opacity:.6;margin:0 0 0 auto;padding:0;white-space:nowrap}
+.espresso .site-footer{max-width:42.9rem;margin-left:auto;margin-right:auto}
+@media(max-width:500px){.interior .site-footer{gap:1rem}.interior .site-footer .contact{gap:1rem}}
+
+.subscribe .prose.intro{font-family:'EB Garamond',Garamond,Georgia,serif}

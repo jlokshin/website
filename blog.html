@@ -19,41 +19,102 @@
   <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-  <link rel="stylesheet" href="style.css?v=marin4">
+  <link rel="stylesheet" href="style.css?v=marin44">
 </head>
 <body class="interior blog">
-  <div class="page">
-    <header class="bar">
-      <a class="home" href="index.html">Jacob Lokshin</a>
+  <header class="bar">
+      <a class="home" href="index.html"><span class="sr">Jacob Lokshin</span><img class="wordmark-art" src="img/jacob-lokshin-wordmark.svg" width="1312" height="132" alt="" aria-hidden="true"></a>
       <nav aria-label="Main navigation">
         <a href="blog.html" aria-current="page">blog</a>
         <a href="about.html">about</a>
         <a href="subscribe.html">subscribe</a>
       </nav>
     </header>
+  <div class="page">
 
     <h1 class="sr">Blog</h1>
 
     <p class="prose intro">Essays and projects. <a href="subscribe.html">Sign up here</a> to get the latest post by email.</p>
 
-    <!-- Essays and projects share one list. To add one: copy an <li>, change the link, title, blurb and the right-hand meta (a date, or a tag like Project / Book / Tool). -->
+    <!-- Each editorial row pairs the original title and description with a decorative animated SVG. -->
     <ul class="entries">
-      <li>
+      <li data-kind="post">
         <a href="krups-963.html">
-          <span class="pip"></span>
-          <div><h2>How a steam espresso maker works</h2><p>The hardware and physics powering my 1985 Krups espresso machine.</p></div>
-          <span class="meta">Post</span>
+          <div class="entry-copy"><h2>How a steam espresso maker works</h2><p>The hardware and physics powering my 1985 Krups espresso machine.</p><span class="meta">Post</span></div>
+          <span class="entry-art coffee-art" aria-hidden="true">
+            <svg viewBox="0 0 280 210" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <g stroke="#35332e" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M38 177q98 3 204-1" opacity=".4"/>
+                <path d="M66 165l5-83q0-10 13-11h68q10 0 11 11l4 83" fill="#f7ecda"/>
+                <path d="M83 70l2-12 45-1 3 13M94 56l1-9h25l2 9" fill="#35332e"/>
+                <path d="M147 83h51q9 0 9 10v11h-51" fill="#35332e"/>
+                <path d="M174 103v12h24v-12M190 115l27 1"/>
+                <path d="M65 166h153l4 10H61z" fill="#35332e"/>
+                <path d="M87 89l-2 62M95 89l-2 62" opacity=".25"/>
+                <circle cx="146" cy="146" r="5" fill="#BF292C" stroke="none"/>
+                <path d="M167 140l3 23q10 6 22 0l3-23z" fill="#faf5ed"/>
+                <path d="M195 145q17-2 12 10-3 4-13 2M163 168h37"/>
+                <path class="coffee-drop" d="M183 120q-7 10 0 11 7-1 0-11" fill="#BF292C" stroke="none"/>
+                <g class="steam steam-one"><path d="M105 38c-12-12 12-14 2-27"/></g>
+                <g class="steam steam-two"><path d="M137 48c-13-13 12-17 2-31"/></g>
+                <path d="M220 66l5-7m-1 20 9-1" stroke="#BF292C"/>
+              </g>
+            </svg>
+          </span>
         </a>
       </li>
-      <li>
+      <li data-kind="project">
         <a href="offer-calculator.html">
-          <span class="pip"></span>
-          <div><h2>Big tech or the hot startup? An offer calculator</h2><p>Compare a public company offer with a startup offer: what each is worth per year, and how big the startup's exit has to be before you come out ahead.</p></div>
-          <span class="meta">Project</span>
+          <div class="entry-copy"><h2>Big tech or the hot startup? An offer calculator</h2><p>Sharing a tool I built for me and my friends to think through offers.</p><span class="meta">Project</span></div>
+          <span class="entry-art offer-art" aria-hidden="true">
+            <svg viewBox="0 0 280 210" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <g stroke="#35332e" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M40 179q97 2 200-1" opacity=".4"/>
+                <path d="M140 71l-1 96m-21 9 21-9 22 9"/>
+                <g class="balance-beam">
+                  <path d="M62 75q77-5 155 0"/>
+                  <path d="M74 77l-23 64h48zM207 77l-24 64h48z" stroke-width="1.5"/>
+                  <path d="M49 141q24 26 51 0zM181 141q25 26 52 0z" fill="#f4e4bf"/>
+                  <g fill="#faf5ed"><path d="M60 129V95h27v34M65 95v-9h17v9"/>
+                    <path d="M67 102h2m7 0h2m-11 9h2m7 0h2m-11 9h2m7 0h2"/></g>
+                  <g class="tiny-rocket">
+                    <path d="M198 117q-3-26 9-39 13 13 9 39z" fill="#faf5ed"/>
+                    <path d="M198 106l-9 13 10-2m17-11 8 13-9-2" fill="#647747"/>
+                    <circle cx="207" cy="99" r="4"/>
+                    <path class="rocket-flame" d="M202 119l5 12 5-12" fill="#BF292C" stroke="#BF292C"/>
+                  </g>
+                </g>
+                <circle cx="140" cy="74" r="5" fill="#BF292C"/>
+                <path d="M140 50v-9m-11 15-6-6m28 6 6-6" stroke="#647747"/>
+              </g>
+            </svg>
+          </span>
+        </a>
+      </li>
+      <li data-kind="post">
+        <a href="https://thestrategybridge.org/the-bridge/2020/3/16/the-moonshot-formula-rediscovering-innovation-in-the-us-air-force">
+          <div class="entry-copy"><h2>The Moonshot Formula: Rediscovering Innovation in the U.S. Air Force</h2><p>What the space race can teach the Air Force about innovation: clear targets, disciplined structures, and sustained investment.</p><span class="meta">The Strategy Bridge · <time datetime="2020-03-16">March 16, 2020</time></span></div>
+          <span class="entry-art moonshot-art" aria-hidden="true">
+            <svg viewBox="0 0 280 210" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <g stroke="#35332e" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="202" cy="61" r="30" fill="#faf5ed"/>
+                <path d="M194 43q-9 0-10 9m27 20q8 0 8-8M188 72l4 3m17-26 3 2" stroke="#b1b9bd"/>
+                <path d="M46 175q87 2 127-63" stroke="#8b9ca5" stroke-dasharray="3 7"/>
+                <g class="moonshot-plane">
+                  <path d="M87 138l36-19 23-45 7-6 1 37 31-9 8 3-39 21-9 28-8 5 1-29-32 18z" fill="#faf5ed"/>
+                  <path d="M138 124l14-22m-29 17 11 4"/>
+                  <path d="M118 149l-10 13m18-10-5 10" stroke="#BF292C"/>
+                </g>
+                <g class="moonshot-stars"><path d="M65 48v10m-5-5h10m89-20v8m-4-4h8m69 104v8m-4-4h8" stroke="#faf5ed"/></g>
+                <path d="M35 189q104-13 210 0" stroke="#8b9ca5"/>
+              </g>
+            </svg>
+          </span>
         </a>
       </li>
     </ul>
 
+    <footer class="site-footer">
     <ul class="contact">
       <li><a href="mailto:jacob@lokshin.co">Email</a></li>
       <li><a href="https://www.linkedin.com/in/jlokshin/" rel="noopener" target="_blank">LinkedIn</a></li>
@@ -61,7 +122,9 @@
     </ul>
 
     <p class="foot">© Jacob Lokshin</p>
+    </footer>
   </div>
-  <div class="landscape" aria-hidden="true"><div class="fog fog-one"></div><div class="fog fog-two"></div></div>
+  <div class="landscape" aria-hidden="true"><div class="animated-landscape" aria-hidden="true"></div></div>
+  <script src="fog.js?v=4" defer></script>
 </body>
 </html>

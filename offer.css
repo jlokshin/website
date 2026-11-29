@@ -1,0 +1,86 @@
+/* Editorial presentation for the original offer model. */
+:root{--cream:#FAF5ED;--ink:#252525;--red:#BF292C;--blue:#235071;--yellow:#dce5c9}
+.offer{font:400 18px/1.55 Inter,sans-serif}
+.offer .bar{display:block;border:0;padding-bottom:0}
+.offer .bar .home{text-transform:none;letter-spacing:0}
+.offer .bar nav a{padding:0;border:0}
+.offer .page{max-width:64rem;padding:3.5rem 3rem 23rem}
+.offer .calc{--paper:#f6efe4;--field:#fffaf3;--muted:#6c655e;--line:#d9d0c4;--pub:#235071;--st:#dce5c9;--st-accent:#647747;--good:#647747;--short:#d7ac97;margin-top:0;font:400 16px/1.55 Inter,sans-serif}
+.offer .calc h1{font:400 46px/1.13 'EB Garamond',Garamond,Georgia,serif;letter-spacing:-.015em;text-align:center;max-width:25ch;margin:0 auto 1.4rem;text-wrap:balance}
+.offer .calc .lede{max-width:42.9rem;margin:0 auto 1rem;font-size:18px;line-height:1.55;text-align:center}
+.offer .calc .lede+.lede{margin-bottom:3rem}
+.offer .calc .stack{gap:1.5rem}
+.offer .calc .two{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem}
+.offer .calc .card{padding:1.5rem;border:1px solid var(--line);background:var(--paper);min-width:0}
+.offer .calc h2{font:500 .68rem/1.5 Inter,sans-serif;letter-spacing:.13em;margin:0 0 1rem}
+.offer .calc .pub,.offer .calc .st{border-top:3px solid var(--pub)}
+.offer .calc .st{border-top-color:var(--st-accent)}
+.offer .calc .tag{font:500 .68rem/1.5 Inter,sans-serif;letter-spacing:.11em;padding:0;margin-bottom:1rem;background:none;color:var(--pub)}
+.offer .calc .st .tag{color:var(--st-accent)}
+.offer .calc .assume{gap:.8rem 1.7rem}
+.offer .calc .assume .lab{font-size:.9rem;font-weight:400}
+.offer .calc .assume .inp{width:90px}
+.offer .calc .inp input{font:400 .85rem/1.5 Inter,sans-serif;border:1px solid #c9bdad;background:var(--field);padding:8px 10px;min-height:38px}
+.offer .calc .inp input:focus{outline:2px solid var(--red);outline-offset:1px}
+.offer .calc .row{grid-template-columns:minmax(0,1fr) 132px;gap:.8rem;margin:1rem 0}
+.offer .calc .row label{font-size:1rem}
+.offer .calc .row small{font-size:.8rem;line-height:1.4}
+.offer .calc .inp .pre,.offer .calc .inp .suf{font:400 .7rem Inter,sans-serif}
+.offer .calc .sec{border-top:1px solid var(--line);margin-top:1.25rem;padding-top:1.25rem}
+.offer .calc button{font:500 .68rem/1.5 Inter,sans-serif;letter-spacing:.02em;text-transform:none;border:1px solid #c9bdad;border-radius:3px;padding:.65rem .85rem;background:var(--cream)}
+.offer .calc button:hover{background:#eae0d1;border-color:var(--ink)}
+.offer .calc button.on{background:var(--ink);color:var(--cream);border-color:var(--ink)}
+.offer .calc .tip>button{font:500 10px/16px Inter,sans-serif;width:18px;height:18px;padding:0;border-radius:50%}
+.offer .calc .tip-pop{font:400 .75rem/1.5 Inter,sans-serif}
+.offer .calc button.toggle{background:none;border:0;padding:0;font-size:.68rem}
+.offer .calc button.toggle .t{font-weight:500;letter-spacing:.08em}
+.offer .calc button.toggle .s{font:400 .75rem/1.5 Inter,sans-serif;color:var(--muted)}
+.offer .calc button.toggle .chev{border:1px solid #c9bdad;width:24px;height:24px}
+.offer .calc .scen .inp{width:72px}
+.offer .calc .scen .inp input{font-size:.75rem}
+.offer .calc th{font:500 .6rem/1.5 Inter,sans-serif;letter-spacing:.04em;text-transform:none}
+.offer .calc td{font-size:.85rem}
+.offer .calc .note{font-size:.85rem}
+.offer .calc .verdict{font:400 1.9rem/1.2 'EB Garamond',Garamond,Georgia,serif;letter-spacing:-.015em;margin-bottom:.75rem}
+.offer .calc .sub{font-size:1rem}
+.offer .calc .tot{padding:1rem 1.1rem;color:var(--ink);border-top:2px solid var(--pub);background:#e5e9e8}
+.offer .calc .tot.s{border-top-color:var(--st-accent);background:#e3e7d9}
+.offer .calc .tot .lbl{font:500 .62rem/1.5 Inter,sans-serif;letter-spacing:.07em;opacity:1}
+.offer .calc .tot .num{font:400 2.25rem/1.2 'EB Garamond',Garamond,Georgia,serif;margin:.3rem 0}
+.offer .calc .tot .brk{font-size:.85rem;opacity:1;color:var(--muted)}
+.offer .calc .callout{border-left:2px solid var(--st-accent);background:var(--field);font-size:1rem}
+.offer .calc .bar-row{font-size:.8rem}
+.offer .calc .val{font:400 .7rem/1.5 Inter,sans-serif}
+.offer .calc .legend{font:400 .65rem/1.5 Inter,sans-serif}
+.offer .calc .notes{max-width:42.9rem;margin:3rem auto 0;font-size:.9rem;line-height:1.65}
+.offer .dock{font:400 .75rem/1.5 Inter,sans-serif;border-radius:4px;box-shadow:0 3px 12px #2525251a;padding:.8rem 1rem;max-width:calc(100% - 24px)}
+.offer .dock .gap{font-weight:500;border-radius:2px}
+.offer .contact{font-weight:400;letter-spacing:-.01em;text-transform:none}
+.offer .contact a{border:0;padding:0}
+.offer .foot{font-weight:400;letter-spacing:0;text-transform:none}
+.offer .toast{font:400 .75rem/1.5 Inter,sans-serif}
+@media(max-width:800px){.offer .page{padding:2.5rem 1.5rem 16rem}.offer .calc .two{grid-template-columns:minmax(0,1fr)}.offer .calc .card{padding:1.2rem}.offer .calc .lede{text-align:left;font-size:1rem}.offer .calc .lede+.lede{margin-bottom:2rem}.offer .calc .assume .f{justify-content:space-between}.offer .calc .row{grid-template-columns:minmax(0,1fr) 132px}.offer .calc .assume{display:grid;grid-template-columns:1fr}}
+@media(max-width:520px){.offer .calc .totals{grid-template-columns:1fr}.offer .dock{gap:.5rem;font-size:.65rem;padding:.7rem}.offer .calc .card{padding:1rem}.offer .calc .tip-pop{width:230px}}
+@media(prefers-reduced-motion:reduce){.offer .dock,.offer .toast{transition:none;scroll-behavior:auto}}
+/* Reserve space for currency prefixes and unit suffixes inside fields. */
+.offer .calc .inp.has-pre input{padding-left:22px}
+.offer .calc .inp.has-suf input{padding-right:32px}
+.offer .calc .assume .inp.has-suf input{padding-right:42px}
+.offer .calc .scen .inp.has-suf input{padding:5px 24px 5px 6px}
+
+/* Literary introduction, with a clear sans-serif interface. */
+.offer .calc .lede{font-family:'EB Garamond',Garamond,Georgia,serif}
+
+.offer .calc .verdict,.offer .calc .tot .num{font-family:Inter,sans-serif}
+
+.offer .calc .pub>.tag,.offer .calc .st>.tag{font-weight:700}
+
+.offer .calc .offer-subtitle{margin-bottom:2.5rem}
+.offer .calc .lede.calculator-instructions{max-width:none;text-align:left;font:400 18px/1.55 'EB Garamond',Garamond,Georgia,serif;margin:0 0 1rem}
+
+
+/* Secondary methodology notes sit beneath a quiet divider. */
+.offer .calc .notes{font-size:12px;line-height:1.6;color:#79736c;border-top:1px solid var(--line);padding-top:1.25rem;margin-top:2.5rem}
+.offer .calc .notes b{font-weight:500;color:#655f58}
+
+.offer .calc .notes{max-width:none}
