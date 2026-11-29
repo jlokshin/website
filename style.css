@@ -36,3 +36,14 @@ body{position:relative;isolation:isolate;-webkit-font-smoothing:antialiased}
 @media(prefers-reduced-motion:reduce){.fog,.fog-two{animation:none;will-change:auto;transform:none}}
 /* Identical adjacent texture tiles make the end-to-start fog transition seamless. */
 .fog{mask-image:none;-webkit-mask-image:none}
+
+/* A literary magazine rhythm: optical serif text, true small caps and quiet utilities. */
+body{font-optical-sizing:auto;font-kerning:normal;font-variant-ligatures:common-ligatures}
+.biography{font-size:1.375rem;line-height:1.46;letter-spacing:-.012em;hyphens:auto;hyphenate-limit-chars:7 3 3;text-wrap:pretty}
+.biography p{margin-bottom:1.6em}
+.k{font-variant-caps:small-caps;font-weight:600;letter-spacing:.045em;font-size:.95em}
+.bar .home,.home-center h1,.entries h2{font-weight:400;letter-spacing:-.025em;font-feature-settings:"kern" 1,"liga" 1}
+.bar nav,.home-center nav{font-size:.875rem;font-weight:500;letter-spacing:.14em}
+.entries h2{line-height:1.16;font-size:2.1rem}.entries p{font-size:1.125rem;line-height:1.5}.meta{font-size:.66rem;letter-spacing:.12em}
+.prose.intro{font-size:1.375rem;line-height:1.48}.contact{font-size:1rem;letter-spacing:-.01em}
+@media(max-width:700px){.biography{font-size:1.16rem;line-height:1.53;letter-spacing:-.005em;text-align:left;hyphens:none}.bar nav,.home-center nav{font-size:.8rem;letter-spacing:.12em}.entries h2{font-size:1.7rem}.prose.intro{font-size:1.2rem}.contact{font-size:.95rem}}
