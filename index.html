@@ -5,7 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Jacob Lokshin</title>
   <meta name="description" content="Essays, projects, and ideas by Jacob Lokshin.">
-  <link rel="preload" href="fonts/league-spartan-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="canonical" href="https://lokshin.co/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Jacob Lokshin">
@@ -23,52 +22,16 @@
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"Person","name":"Jacob Lokshin","url":"https://lokshin.co/","image":"https://lokshin.co/img/og.png","email":"mailto:jacob@lokshin.co","jobTitle":"Product leader, applied AI","worksFor":{"@type":"Organization","name":"Capital One"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"Stanford Graduate School of Business"},{"@type":"CollegeOrUniversity","name":"University of Southern California"}],"homeLocation":{"@type":"Place","name":"Palo Alto, California"},"sameAs":["https://www.linkedin.com/in/jlokshin/","https://substack.com/@loks"]}
   </script>
-  <link rel="stylesheet" href="style.css?v=32">
+  <link rel="stylesheet" href="style.css?v=marin1">
 </head>
 <body class="home">
-  <main class="stage">
-    <div class="poster">
-      <div class="grp">
-        <div class="yext" aria-hidden="true"></div>
-        <img class="art-y" src="img/yellow.webp" width="1086" height="451" alt="" aria-hidden="true">
-        <img class="art" src="img/art.webp" width="1086" height="1448" alt="Portrait of Jacob Lokshin">
-      </div>
-
-      <h1 class="title"><span>Jacob</span><span>Lokshin</span></h1>
-
-      <ul class="menu">
-        <li><a href="blog.html"><span class="dot y"></span><span class="label">Blog</span><span class="arrow">→</span></a></li>
-        <li><a href="about.html"><span class="dot r"></span><span class="label">About</span><span class="arrow">→</span></a></li>
-        <li><a href="subscribe.html"><span class="dot b"></span><span class="label">Subscribe</span><span class="arrow">→</span></a></li>
-      </ul>
-
-      <dl class="contact-cta">
-        <dt>Email</dt><dd><a href="mailto:jacob@lokshin.co"><span class="hd">jacob@lokshin.co</span><span class="nm">Email</span></a></dd>
-        <dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/jlokshin/" rel="noopener" target="_blank"><span class="hd">jlokshin</span><span class="nm">LinkedIn</span></a></dd>
-        <dt>Substack</dt><dd><a href="https://substack.com/@loks" rel="noopener" target="_blank"><span class="hd">loks</span><span class="nm">Substack</span></a></dd>
-      </dl>
+  <main class="home-stage">
+    <div class="home-center">
+      <h1>Jacob Lokshin</h1>
+      <nav aria-label="Main navigation"><a href="blog.html">blog</a><a href="about.html">about</a><a href="subscribe.html">subscribe</a></nav>
     </div>
+    <ul class="contact home-contact"><li><a href="mailto:jacob@lokshin.co">Email</a></li><li><a href="https://www.linkedin.com/in/jlokshin/" rel="noopener" target="_blank">LinkedIn</a></li><li><a href="https://substack.com/@loks" rel="noopener" target="_blank">Substack</a></li></ul>
   </main>
-<script>
-(function(){
-  var P=[9999,9999,9999,9999,9999,9999,9999,9999,9999,9999,9999,9999,9999,9999,9999,9999,9999,9999,9999,9999,9999,9999,9999,9999,9999,9999,9999,9999,9999,9999,9999,9999,9999,9999,9999,9999,9999,9999,9999,9999,9999,9999,9999,9999,9999,9999,9999,1069,771,779,795,797,618,607,583,555,551,539,530,523,517,513,509,505,502,500,499,494,491,489,485,482,481,478,479,478,479,481,483,484,477,468,459,451,442,434,426,418,410,402,395,388,381,374,368,361,355,349,343,338,332,327,322,317,312,307,303,298,294,290,286,282,278,274,270,267,263,260,257,254,251,248,245,243,240,238,236,233,231,229,227,226,224,223,221,220,219,218,217,216,215,215,214,214,214,214,214,214,215,215,216,216,217,218,219,221,222,224,225,227,229,231,233,236,238,241,244,247,250,253,257,261,264,269,273,277,282,287,292,298,9999], B=8, W=1086;
-  var root=document.querySelector('.stage'), art=document.querySelector('.art');
-  function clash(){
-    var a=art.getBoundingClientRect(); if(!a.width) return false; var s=a.width/W;
-    var items=document.querySelectorAll('.menu a'), pad=14;
-    for(var i=0;i<items.length;i++){
-      var r=items[i].getBoundingClientRect();
-      var y0=Math.max(0,Math.floor((r.top-pad-a.top)/s/B)), y1=Math.min(P.length-1,Math.floor((r.bottom+pad-a.top)/s/B));
-      for(var y=y0;y<=y1;y++){ if(a.left+P[y]*s < r.right+pad) return true; }
-    }
-    return false;
-  }
-  function fit(){
-    var f=1; root.style.setProperty('--fit',f);
-    while(clash() && f>0.55){ f=Math.round((f-0.03)*100)/100; root.style.setProperty('--fit',f); }
-  }
-  fit(); addEventListener('resize',fit); if(document.fonts) document.fonts.ready.then(fit);
-})();
-</script>
+  <div class="landscape" aria-hidden="true"><div class="fog fog-one"></div><div class="fog fog-two"></div></div>
 </body>
 </html>
